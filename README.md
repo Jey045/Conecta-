@@ -1,4 +1,4 @@
-# Conecta+
+# Conecta-
 
 Uma plataforma web moderna que combina recursos de rede social e marketplace.
 
